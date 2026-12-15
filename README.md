@@ -114,6 +114,7 @@ TChem v3 is written in C++ and is based on [Kokkos](https://github.com/kokkos) f
 ### 1.1\. Citing
 
 * Kyungjoo Kim, Oscar Diaz-Ibarra, Cosmin Safta, and Habib Najm, TChem v3.0 - A Software Toolkit for the Analysis of Complex Kinetic Models, Sandia National Laboratories, SAND 2021-14064, 2021.
+* Kyungjoo Kim, Oscar H. Díaz-Ibarra, Habib N. Najm, Judit Zádor, and Cosmin Safta, TChem: A performance portable parallel software toolkit for complex kinetic mechanisms, Computer Physics Communications, 285, 108628, 2023. doi:10.1016/j.cpc.2022.108628
 
 <a name="nomenclature"></a>  
 
